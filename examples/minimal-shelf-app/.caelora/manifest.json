@@ -1,0 +1,20 @@
+{
+  "created": [
+    "docs/spec/index.md",
+    "docs/spec/decisions.md",
+    "tasks/todo.md",
+    "tasks/debug.md",
+    "tasks/lessons.md"
+  ],
+  "hosts": {
+    "AGENTS.md": {
+      "created": true,
+      "separator": ""
+    },
+    "CLAUDE.md": {
+      "created": true,
+      "separator": ""
+    }
+  },
+  "script": "ba3f64d50843ac7bade815e6049975eab1829aaa2a6abb3157f2c99f87842c66"
+}

@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="616" height="126" viewBox="0 0 616 126" role="img" aria-label="VECTOR / CAELORA">
+  <rect width="616" height="126" rx="8" fill="#F5F1E7"/>
+  <circle cx="68" cy="63" r="43" fill="none" stroke="#B88742" stroke-width="1.8"/>
+  <circle cx="68" cy="63" r="36" fill="none" stroke="#B88742" stroke-width=".6"/>
+  <path d="M0 -71L10 -24.142136L0 0L-10 -24.142136Z" transform="translate(68 63) scale(.5) rotate(0)" fill="#F5F1E7" stroke="#152136" stroke-width="2.8"/>
+  <path d="M0 -71L0 0L-10 -24.142136Z" transform="translate(68 63) scale(.5) rotate(0)" fill="#152136"/>
+  <path d="M0 -49L10 -24.142136L0 0L-10 -24.142136Z" transform="translate(68 63) scale(.5) rotate(45)" fill="#F5F1E7" stroke="#B88742" stroke-width="2.8"/>
+  <path d="M0 -49L0 0L-10 -24.142136Z" transform="translate(68 63) scale(.5) rotate(45)" fill="#B88742"/>
+  <path d="M0 -71L10 -24.142136L0 0L-10 -24.142136Z" transform="translate(68 63) scale(.5) rotate(90)" fill="#F5F1E7" stroke="#152136" stroke-width="2.8"/>
+  <path d="M0 -71L0 0L-10 -24.142136Z" transform="translate(68 63) scale(.5) rotate(90)" fill="#152136"/>
+  <path d="M0 -49L10 -24.142136L0 0L-10 -24.142136Z" transform="translate(68 63) scale(.5) rotate(135)" fill="#F5F1E7" stroke="#B88742" stroke-width="2.8"/>
+  <path d="M0 -49L0 0L-10 -24.142136Z" transform="translate(68 63) scale(.5) rotate(135)" fill="#B88742"/>
+  <path d="M0 -71L10 -24.142136L0 0L-10 -24.142136Z" transform="translate(68 63) scale(.5) rotate(180)" fill="#F5F1E7" stroke="#152136" stroke-width="2.8"/>
+  <path d="M0 -71L0 0L-10 -24.142136Z" transform="translate(68 63) scale(.5) rotate(180)" fill="#152136"/>
+  <path d="M0 -49L10 -24.142136L0 0L-10 -24.142136Z" transform="translate(68 63) scale(.5) rotate(225)" fill="#F5F1E7" stroke="#B88742" stroke-width="2.8"/>
+  <path d="M0 -49L0 0L-10 -24.142136Z" transform="translate(68 63) scale(.5) rotate(225)" fill="#B88742"/>
+  <path d="M0 -71L10 -24.142136L0 0L-10 -24.142136Z" transform="translate(68 63) scale(.5) rotate(270)" fill="#F5F1E7" stroke="#152136" stroke-width="2.8"/>
+  <path d="M0 -71L0 0L-10 -24.142136Z" transform="translate(68 63) scale(.5) rotate(270)" fill="#152136"/>
+  <path d="M0 -49L10 -24.142136L0 0L-10 -24.142136Z" transform="translate(68 63) scale(.5) rotate(315)" fill="#F5F1E7" stroke="#B88742" stroke-width="2.8"/>
+  <path d="M0 -49L0 0L-10 -24.142136Z" transform="translate(68 63) scale(.5) rotate(315)" fill="#B88742"/>
+  <circle cx="68" cy="63" r="4" fill="#B88742"/>
+  <path d="M0 0L8 24L16 0" transform="translate(151 46) scale(1.4)" fill="none" stroke="#152136" stroke-width="1.65" stroke-linecap="square" stroke-linejoin="round"/>
+  <path d="M16 0H0V24H16M0 12H13" transform="translate(179 46) scale(1.4)" fill="none" stroke="#152136" stroke-width="1.65" stroke-linecap="square" stroke-linejoin="round"/>
+  <path d="M16 2L13 0H4L0 4V20L4 24H13L16 22" transform="translate(207 46) scale(1.4)" fill="none" stroke="#152136" stroke-width="1.65" stroke-linecap="square" stroke-linejoin="round"/>
+  <path d="M0 0H16M8 0V24" transform="translate(235 46) scale(1.4)" fill="none" stroke="#152136" stroke-width="1.65" stroke-linecap="square" stroke-linejoin="round"/>
+  <path d="M4 0H12L16 4V20L12 24H4L0 20V4Z" transform="translate(263 46) scale(1.4)" fill="none" stroke="#152136" stroke-width="1.65" stroke-linecap="square" stroke-linejoin="round"/>
+  <path d="M0 24V0H12L16 4V9L12 13H0M8 13L16 24" transform="translate(291 46) scale(1.4)" fill="none" stroke="#152136" stroke-width="1.65" stroke-linecap="square" stroke-linejoin="round"/>
+  <path d="M14 0L2 24" transform="translate(334 46) scale(1.4)" fill="none" stroke="#B88742" stroke-width="1.65" stroke-linecap="square" stroke-linejoin="round"/>
+  <path d="M16 2L13 0H4L0 4V20L4 24H13L16 22" transform="translate(377 46) scale(1.4)" fill="none" stroke="#152136" stroke-width="1.65" stroke-linecap="square" stroke-linejoin="round"/>
+  <path d="M0 24L8 0L16 24M3.7 14H12.3" transform="translate(405 46) scale(1.4)" fill="none" stroke="#152136" stroke-width="1.65" stroke-linecap="square" stroke-linejoin="round"/>
+  <path d="M16 0H0V24H16M0 12H13" transform="translate(433 46) scale(1.4)" fill="none" stroke="#152136" stroke-width="1.65" stroke-linecap="square" stroke-linejoin="round"/>
+  <path d="M0 0V24H16" transform="translate(461 46) scale(1.4)" fill="none" stroke="#152136" stroke-width="1.65" stroke-linecap="square" stroke-linejoin="round"/>
+  <path d="M4 0H12L16 4V20L12 24H4L0 20V4Z" transform="translate(489 46) scale(1.4)" fill="none" stroke="#152136" stroke-width="1.65" stroke-linecap="square" stroke-linejoin="round"/>
+  <path d="M0 24V0H12L16 4V9L12 13H0M8 13L16 24" transform="translate(517 46) scale(1.4)" fill="none" stroke="#152136" stroke-width="1.65" stroke-linecap="square" stroke-linejoin="round"/>
+  <path d="M0 24L8 0L16 24M3.7 14H12.3" transform="translate(545 46) scale(1.4)" fill="none" stroke="#152136" stroke-width="1.65" stroke-linecap="square" stroke-linejoin="round"/>
+</svg>
